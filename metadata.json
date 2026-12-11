@@ -1,0 +1,8 @@
+{
+  "name": "ConnectAble AI",
+  "description": "Inclusive assistive communication platform for hearing, speech, and visual impairments with ISL sign landmark recognition, speech-to-text, text-to-speech, verified ISL dictionary lookup, real-time messaging, and accessibility controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
